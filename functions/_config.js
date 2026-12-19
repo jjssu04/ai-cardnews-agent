@@ -45,7 +45,7 @@ export const 멈춤 = `
 // 5. 쓰는 모델
 // 한국어가 어색하면 "@cf/meta/llama-3.1-8b-instruct" 로 바꿔 보세요.
 // 큰 모델일수록 하루 무료 한도(10,000 뉴런)가 빨리 닳습니다.
-export const 모델 = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+export const 모델 = "@cf/meta/llama-3.1-8b-instruct";
 
 // 6. 화면에 보일 글
 export const 화면 = {
